@@ -1,8 +1,8 @@
-# Policy Horizon Scanning and Weak Signal Detection Tool
+#Horizon Scanning and Weak Signal Detection Tool
 
-*A Python toolkit that periodically (or on-demand) harvests labour-market & social-policy signals from open sources, enriches them with NLP, stores semantic embeddings in FAISS, and answers questions through a Retrieval-Augmented Generation (RAG) agent (CLI **and** Streamlit UI).*
+A Python toolkit that periodically (or on-demand) collects political, social, and economic information from open sources, enriches it with natural language processing, stores semantic embeddings in FAISS,, and answers questions through a Retrieval-Augmented Generation (RAG) agent (CLI **and** Streamlit UI).*
 
-*Although pre-configured for labour-market and social-policy content, the pipeline is domain-agnostic — drop in a new **profile** file (feeds + keywords) and you’re ready for climate tech, healthcare innovation, or any other topic.*
+Although pre-configured for labour-market and social-policy content, the pipeline is domain-agnostic — drop in a new **profile** file (feeds + keywords) and you’re ready for climate tech, healthcare innovation, or any other topic.*
 
 ---
 

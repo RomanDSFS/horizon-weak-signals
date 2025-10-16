@@ -1,0 +1,3 @@
+# config/config.sample.yaml
+SCOPUS_API_KEY: " "
+OPENAIRE_EMAIL: false     
